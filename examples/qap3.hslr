@@ -1,0 +1,11 @@
+12 9
+0 QAP aw-plus 3
+scale 1.0
+c dense
+0 1 2
+1 0 3
+2 3 0
+b dense
+0 4 5
+4 0 6
+5 6 0
