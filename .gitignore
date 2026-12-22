@@ -1,0 +1,12 @@
+/bin/
+/dist/
+*.tar.gz
+*.tar.xz
+*.zip
+*.phr
+*.o
+*.so
+*.dylib
+hallar_u
+hallar_u_gpu
+.DS_Store
